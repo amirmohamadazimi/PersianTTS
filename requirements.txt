@@ -1,0 +1,19 @@
+# Core
+fastapi==0.123.5
+uvicorn[standard]==0.30.3
+pydantic[email]==2.9.2
+pydantic-settings==2.3.4
+
+# Robustness & Perf
+slowapi==0.1.9  # Rate limiting
+tenacity==8.5.0  # Retries (minor update)
+prometheus-fastapi-instrumentator==7.1.0  # Metrics
+
+# Logging & Utils
+loguru==0.7.2
+
+# Deployment
+gunicorn==22.0.0
+
+# Optional: For Redis rate limiting (install/run Redis separately)
+ redis==5.0.3
